@@ -16,6 +16,15 @@ npm run build      # static files in dist/
 npm run preview    # serve dist/
 ```
 
+## Image
+
+Every push to `main` builds `ghcr.io/ademboukabes/multai-site:latest` (nginx serving `dist/`).
+Run it with:
+
+```bash
+docker run --rm -p 127.0.0.1:8080:80 ghcr.io/ademboukabes/multai-site:latest
+```
+
 ## Where things are
 
 | Path | What |
