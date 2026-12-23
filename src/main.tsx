@@ -12,6 +12,7 @@ import "./styles/stack.css";
 import "./styles/self-host.css";
 import "./styles/contribute.css";
 import "./styles/footer.css";
+import "./styles/responsive.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
