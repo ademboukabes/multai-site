@@ -9,6 +9,7 @@ import "./styles/layout.css";
 import "./styles/hero.css";
 import "./styles/sections.css";
 import "./styles/stack.css";
+import "./styles/self-host.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

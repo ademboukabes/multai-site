@@ -1,0 +1,15 @@
+.self-host { display: flex; align-items: center; gap: 80px; }
+.self-host__copy { display: flex; flex: 1; flex-direction: column; gap: 28px; min-width: 0; }
+.self-host__points { display: flex; flex-direction: column; gap: 14px; }
+.self-host__points li { display: flex; align-items: center; gap: 10px; color: var(--navy); }
+
+.terminal { flex: none; width: 640px; border-radius: 20px; background: var(--navy-deep); box-shadow: var(--shadow-float); overflow: hidden; }
+.terminal__bar { display: flex; align-items: center; gap: 8px; padding: 14px 20px; background: var(--navy); }
+.terminal__bar > span:not(.terminal__title) { width: 12px; height: 12px; border-radius: 50%; }
+.terminal__title { margin-left: 8px; color: var(--on-dark-muted); }
+.terminal__body { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 28px; overflow-x: auto; }
+.terminal__line { display: flex; gap: 12px; white-space: pre; }
+.terminal__line--command { color: var(--paper); }
+.terminal__line--comment, .terminal__line--blank { color: var(--on-dark-muted); }
+.terminal__line--output { color: var(--success); }
+.terminal__prompt { color: var(--periwinkle); user-select: none; }

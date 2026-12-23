@@ -2,6 +2,7 @@ import { Features } from "./sections/Features";
 import { Hero } from "./sections/Hero";
 import { HowItWorks } from "./sections/HowItWorks";
 import { Privacy } from "./sections/Privacy";
+import { SelfHost } from "./sections/SelfHost";
 import { Stack } from "./sections/Stack";
 
 export function App() {
@@ -13,6 +14,7 @@ export function App() {
         <HowItWorks />
         <Privacy />
         <Stack />
+        <SelfHost />
       </main>
     </div>
   );
