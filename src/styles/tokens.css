@@ -1,0 +1,46 @@
+/* Generated from the Figma file "multAI — Open source showcase" (collection multAI, mode Light). */
+:root {
+  --navy: #000350;
+  --navy-deep: #00012c;
+  --indigo: #0006b1;
+  --lavender: #d9ddff;
+  --periwinkle: #8e94e8;
+  --paper: #f9faff;
+  --secondary: #e6e9ff;
+  --muted-foreground: #54588b;
+  --white: #ffffff;
+  --accent: #ecfeff;
+  --accent-foreground: #0092b8;
+  --success: #10b981;
+  --on-dark-muted: #a9aed8;
+  --on-dark-line: #1b1e66;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 24px;
+  --radius-full: 999px;
+
+  --shadow-card: 0 8px 24px -6px rgb(0 3 80 / 0.06);
+  --shadow-float: 0 24px 64px -12px rgb(0 6 177 / 0.22);
+
+  --font-heading: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-code: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Text styles */
+.t-display { font: 800 72px/80px var(--font-heading); letter-spacing: -0.025em; }
+.t-h1 { font: 700 48px/56px var(--font-heading); letter-spacing: -0.02em; }
+.t-h2 { font: 700 40px/48px var(--font-heading); letter-spacing: -0.015em; }
+.t-h3 { font: 600 24px/32px var(--font-heading); letter-spacing: -0.005em; }
+.t-h4 { font: 600 20px/28px var(--font-heading); }
+.t-body-lg { font: 400 20px/32px var(--font-body); }
+.t-body { font: 400 16px/26px var(--font-body); }
+.t-strong { font: 600 16px/24px var(--font-body); }
+.t-small { font: 400 14px/22px var(--font-body); }
+.t-overline { font: 700 13px/16px var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; }
+.t-button { font: 600 16px/20px var(--font-body); }
+.t-code { font: 400 15px/24px var(--font-code); }
