@@ -91,5 +91,24 @@
   .footer__top { row-gap: 32px; column-gap: 16px; flex-wrap: wrap; }
   .footer__column { width: auto; flex: 1; gap: 10px; }
   .footer__column ul { gap: 10px; }
+
+  /* Phones get the essentials only: the details stay on larger screens. */
+  .section-header__subtitle,
+  .arch,
+  .promises__text .t-small,
+  .self-host__points,
+  .contribute__text { display: none; }
+  .section-header { gap: 10px; }
+  .hero { gap: 32px; }
+  .hero__content { gap: 32px; }
+  .hero__copy { gap: 20px; }
+  .hero__proof { gap: 8px 16px; }
+  .visual { zoom: 0.5; }
+  .promises li { align-items: center; }
+  .self-host__copy { gap: 0; }
+  .contribute__copy { gap: 18px; }
+  .contribute__numbers { flex-wrap: nowrap; gap: 16px; }
+  .contribute__numbers dt { font-size: 26px; line-height: 32px; }
+  .contribute__numbers dd { font-size: 12px; line-height: 16px; }
 }
 
