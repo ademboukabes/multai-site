@@ -5,6 +5,8 @@ import "./styles/fonts";
 import "./styles/tokens.css";
 import "./styles/base.css";
 import "./styles/components.css";
+import "./styles/layout.css";
+import "./styles/hero.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

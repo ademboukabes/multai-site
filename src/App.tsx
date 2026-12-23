@@ -1,3 +1,9 @@
+import { Hero } from "./sections/Hero";
+
 export function App() {
-  return <main>multAI</main>;
+  return (
+    <div id="top">
+      <Hero />
+    </div>
+  );
 }
