@@ -46,6 +46,50 @@
   .terminal__line { white-space: pre-wrap; overflow-wrap: anywhere; }
   .contribute { padding: 32px 24px; border-radius: var(--radius-3xl); }
   .contribute__numbers { gap: 24px; }
-  .footer__column { width: calc(50% - 32px); }
   .footer__bottom { flex-direction: column; align-items: flex-start; }
+
+  /* Keep the phone page short: swipe rows instead of long stacks. */
+  .section { gap: 32px; padding-top: 56px; padding-bottom: 56px; }
+
+  .feature-grid,
+  .stack-columns {
+    display: flex;
+    gap: 12px;
+    width: auto;
+    align-self: stretch;
+    min-width: 0;
+    margin: 0 -24px;
+    padding: 4px 24px 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 24px;
+    scrollbar-width: none;
+    align-items: stretch;
+  }
+  .feature-grid::-webkit-scrollbar,
+  .stack-columns::-webkit-scrollbar { display: none; }
+  .feature-card,
+  .stack-column { flex: 0 0 78%; scroll-snap-align: start; }
+  .feature-card { padding: 22px; gap: 12px; }
+
+  .steps { grid-template-columns: 1fr; row-gap: 24px; }
+  .step { display: grid; grid-template-columns: 44px 1fr; column-gap: 16px; row-gap: 4px; }
+  .step__number { grid-row: span 2; }
+
+  .privacy__art { display: none; }
+  .promises { gap: 16px; }
+
+  .arch { gap: 16px; }
+  .arch__group { gap: 8px; }
+  .arch__box { padding: 10px 14px; }
+  .arch__box .t-small { display: none; }
+  .arch__arrow { margin: 14px 0; }
+
+  .self-host__points { gap: 10px; }
+
+  .footer { gap: 32px; padding-top: 56px; }
+  .footer__top { row-gap: 32px; column-gap: 16px; flex-wrap: wrap; }
+  .footer__column { width: auto; flex: 1; gap: 10px; }
+  .footer__column ul { gap: 10px; }
 }
+
