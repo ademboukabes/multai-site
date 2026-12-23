@@ -1,5 +1,6 @@
 import { Contribute } from "./sections/Contribute";
 import { Features } from "./sections/Features";
+import { Footer } from "./sections/Footer";
 import { Hero } from "./sections/Hero";
 import { HowItWorks } from "./sections/HowItWorks";
 import { Privacy } from "./sections/Privacy";
@@ -18,6 +19,7 @@ export function App() {
         <SelfHost />
         <Contribute />
       </main>
+      <Footer />
     </div>
   );
 }

@@ -11,6 +11,7 @@ import "./styles/sections.css";
 import "./styles/stack.css";
 import "./styles/self-host.css";
 import "./styles/contribute.css";
+import "./styles/footer.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
