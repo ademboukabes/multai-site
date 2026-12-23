@@ -43,7 +43,7 @@ export function Contribute() {
             ))}
           </dl>
         </div>
-        <Mascot scale={1.7} rotate={8} style={{ position: "relative", flex: "none" }} />
+        <Mascot className="contribute__mascot" scale={1.7} rotate={8} />
       </div>
     </section>
   );

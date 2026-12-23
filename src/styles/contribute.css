@@ -18,3 +18,4 @@
 .contribute__numbers div { display: flex; flex-direction: column; gap: 2px; }
 .contribute__numbers dt { color: var(--white); }
 .contribute__numbers dd { margin: 0; color: var(--lavender); }
+.contribute__mascot { flex: none; }
