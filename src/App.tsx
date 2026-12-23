@@ -1,3 +1,4 @@
+import { Contribute } from "./sections/Contribute";
 import { Features } from "./sections/Features";
 import { Hero } from "./sections/Hero";
 import { HowItWorks } from "./sections/HowItWorks";
@@ -15,6 +16,7 @@ export function App() {
         <Privacy />
         <Stack />
         <SelfHost />
+        <Contribute />
       </main>
     </div>
   );

@@ -10,6 +10,7 @@ import "./styles/hero.css";
 import "./styles/sections.css";
 import "./styles/stack.css";
 import "./styles/self-host.css";
+import "./styles/contribute.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

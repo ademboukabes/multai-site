@@ -1,0 +1,20 @@
+.contribute {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 72px;
+  border-radius: 32px;
+  background: var(--indigo);
+  overflow: hidden;
+}
+.contribute > :not(.contribute__glow) { position: relative; }
+.contribute__glow { position: absolute; left: 780px; top: -160px; width: 600px; height: 600px; border-radius: 50%; background: rgb(142 148 232 / 0.5); filter: blur(80px); }
+.contribute__copy { display: flex; flex: 1; flex-direction: column; gap: 24px; min-width: 0; }
+.contribute__title { max-width: 620px; color: var(--white); }
+.contribute__text { max-width: 600px; color: var(--lavender); }
+.contribute__actions { display: flex; flex-wrap: wrap; gap: 16px; }
+.contribute__numbers { display: flex; flex-wrap: wrap; gap: 40px; margin: 0; }
+.contribute__numbers div { display: flex; flex-direction: column; gap: 2px; }
+.contribute__numbers dt { color: var(--white); }
+.contribute__numbers dd { margin: 0; color: var(--lavender); }
