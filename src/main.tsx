@@ -8,6 +8,7 @@ import "./styles/components.css";
 import "./styles/layout.css";
 import "./styles/hero.css";
 import "./styles/sections.css";
+import "./styles/stack.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
