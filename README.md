@@ -1,4 +1,4 @@
-# multAI website
+# multAI website:
 
 The showcase site of [multAI](https://github.com/MicroClub-USTHB/multAI), the open source event photo
 platform of Micro Club USTHB.
